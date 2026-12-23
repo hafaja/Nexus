@@ -1,0 +1,19 @@
+INTRANET DE NEXUS · v1 (pk419, sustituye a pk418)
+
+La base de datos YA ESTÁ CREADA en el proyecto de Supabase «cuidatea» (tablas que empiezan por nx_).
+No hay que ejecutar ningún SQL: el archivo de la carpeta supabase es solo copia de lo aplicado.
+config.js ya lleva la dirección y la clave pública del proyecto.
+
+1) GITHUB (repositorio hafaja/Nexus)
+   - Sube la carpeta «intranet» entera (index.html, config.js, nx.js, nx.css).
+   - Sustituye el index.html de la raíz (añade el enlace «🔒 Intranet» al pie).
+
+2) SUPABASE › Authentication › URL Configuration › Redirect URLs
+   - Añade: https://hafaja.github.io/Nexus/intranet/
+     (para que «He olvidado la contraseña» vuelva a la Intranet). No cambies la Site URL de CuidaTEA.
+
+3) PRIMERA ENTRADA
+   - https://hafaja.github.io/Nexus/intranet/
+   - Tu correo ya tiene cuenta en este proyecto: pulsa «Entrar» con la contraseña que usas en CuidaTEA.
+   - Te pedirá el código de alta (te lo doy en el chat). Solo una vez.
+   - En «Equip» añade a las demás personas: a cada una le sale su código de alta.
