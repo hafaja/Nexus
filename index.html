@@ -24,7 +24,7 @@ section{padding:72px 0}.soft{background:var(--pale)}h2{font-size:clamp(2rem,4vw,
 .banner{background:linear-gradient(120deg,var(--b),#0873a8);color:white;border-radius:25px;padding:38px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center}.banner h2{color:white}.banner p{color:#e4f0f7}.banner strong{color:#ffe0a6;font-size:1.1rem}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.panel{background:white;border:1px solid #e6eef2;border-radius:20px;padding:24px}.panel h3{color:var(--b);margin-top:0}.panel p{color:var(--muted)}
 footer{background:#082f4c;color:#d9e7ef;padding:27px 0}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer strong{color:white}footer span{color:#ffc15a}
-@media(max-width:850px){nav{gap:12px}nav a:not(.cta){display:none}.hero-grid,.banner,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.activities{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:850px){nav{gap:12px}nav a:not(.cta):not(.acc){display:none}.hero-grid,.banner,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.activities{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){section{padding:54px 0}.list,.activities{grid-template-columns:1fr}.banner{padding:25px}.nav{height:64px}.cta{padding:9px 13px;font-size:.85rem}}
 img{max-width:100%}
 .about{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;margin-bottom:34px}.about .head{margin-bottom:0}
@@ -72,8 +72,10 @@ img{max-width:100%}
 @media(max-width:850px){.hero{min-height:0;padding:40px 0 64px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero-bg .map-bg{right:-25%;height:80%;top:18%;opacity:.4}.hero-logo{max-width:210px;order:-1;justify-self:center;align-self:center;margin:0}.foot-grid{grid-template-columns:1fr 1fr}.brand img{height:44px}}
 @media(max-width:560px){.hero-text{padding:22px}.foot-grid{grid-template-columns:1fr}.brand img{height:38px}}
 @media(max-width:850px){.map-extra{display:none}}
+nav a.acc{border:1.5px solid var(--b);color:var(--b);border-radius:999px;padding:7px 13px;font-size:.85rem;white-space:nowrap}nav a.acc:hover{background:var(--b);color:#fff}
+@media(max-width:560px){nav a.acc{padding:7px 10px;font-size:.8rem}}
 </style></head><body>
-<header><div class="wrap nav"><a class="brand" href="#inici" aria-label="Nexus Espanya-Àfrica, iniciatives socials — inici"><img src="assets/logo/nexus-logo-horitzontal.png" alt="Nexus Espanya-Àfrica, iniciatives socials" width="900" height="222"></a><nav><a href="#qui-som">Qui som</a><a href="#finalitats">Finalitats</a><a href="#activitats">Activitats</a><a href="#cooperacio">Cooperació</a><a href="#xarxa">Xarxa</a><a class="cta" href="#contacte">Contacte</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#inici" aria-label="Nexus Espanya-Àfrica, iniciatives socials — inici"><img src="assets/logo/nexus-logo-horitzontal.png" alt="Nexus Espanya-Àfrica, iniciatives socials" width="900" height="222"></a><nav><a href="#qui-som">Qui som</a><a href="#finalitats">Finalitats</a><a href="#activitats">Activitats</a><a href="#cooperacio">Cooperació</a><a href="#xarxa">Xarxa</a><a class="cta" href="#contacte">Contacte</a><a class="acc" href="intranet/" rel="nofollow" title="Accés per a l'equip de Nexus">🔒 Intranet</a></nav></div></header>
 <main>
 <section class="hero" id="inici">
 <div class="hero-bg" aria-hidden="true"><div class="hero-foto"><div class="slide s1"></div><div class="slide s2"></div></div><div class="hero-cel"></div><svg class="map-bg" aria-hidden="true" preserveAspectRatio="xMidYMid meet" viewBox="0 0 640 720">
